@@ -1,0 +1,23 @@
+:root{ --bg:#f7f6f2; --card:#ffffff; --borde:#e6e3da; --tinta:#1c1f1a; --texto:#373a33; --suave:#6d7066; --acento:#3f5a45; --marca:#c4603c;
+  --serif:"Lora", Georgia, serif; --sans:"Nunito Sans", system-ui, -apple-system, sans-serif; }
+@media (prefers-color-scheme: dark){ :root{ --bg:#161815; --card:#1f221e; --borde:#30342e; --tinta:#eef0e8; --texto:#d9dcd2; --suave:#a3a89b; --acento:#9cc0a4; --marca:#e07a52; color-scheme:dark } }
+*{ box-sizing:border-box }
+body{ margin:0; background:var(--bg); color:var(--texto); font-family:var(--sans); font-size:17px; line-height:1.55;
+  padding:28px max(16px, env(safe-area-inset-right)) 48px max(16px, env(safe-area-inset-left)); }
+main{ max-width:600px; margin:0 auto; display:grid; gap:22px; }
+a{ color:var(--acento); }
+.top{ font-size:12px; font-weight:700; letter-spacing:.2em; text-transform:uppercase; color:var(--suave); text-decoration:none; }
+.cliente{ font-size:12px; font-weight:700; letter-spacing:.2em; text-transform:uppercase; color:var(--marca); }
+h1{ font-family:var(--serif); font-weight:600; font-size:clamp(28px,7vw,36px); line-height:1.15; color:var(--tinta); margin:4px 0 0; text-wrap:balance; }
+.bajada{ margin:0; color:var(--suave); }
+.ir{ background:var(--card); border:1px solid var(--borde); border-radius:12px; padding:12px 14px; }
+.ir strong{ color:var(--tinta); }
+.paso, .aviso, .item{ background:var(--card); border:1px solid var(--borde); border-radius:16px; padding:18px; display:grid; gap:12px; }
+.paso h2, .aviso h2{ margin:0; display:flex; gap:12px; align-items:baseline; font-family:var(--serif); font-weight:600; font-size:21px; color:var(--tinta); line-height:1.3; }
+.num{ flex:none; display:inline-grid; place-items:center; width:30px; height:30px; border-radius:50%; background:var(--marca); color:#fff; font-family:var(--sans); font-size:16px; font-weight:700; transform:translateY(-2px); }
+.paso p, .aviso p, .item p{ margin:0; }
+.paso img{ display:block; width:100%; max-width:380px; height:auto; border-radius:10px; border:1px solid var(--borde); }
+.aviso{ background:color-mix(in srgb, #f2c94c 18%, var(--card)); }
+.item a{ font-family:var(--serif); font-size:20px; font-weight:600; color:var(--tinta); text-decoration:none; }
+.item a:hover{ text-decoration:underline; }
+footer{ color:var(--suave); font-size:14px; text-align:center; }
