@@ -3,7 +3,29 @@
   "titulo": "Centro de Ayuda",
   "dominio": "soporte.studiocomplex.com.ar",
   "colecciones": [
-    { "id": "lily-reviews", "nombre": "Reseñas con Lily", "icono": "estrella",
-      "descripcion": "Cómo aprobar, responder y mostrar las reseñas que dejan tus clientes en la tienda." }
+    {
+      "id": "asistente-ia",
+      "nombre": "Asistente con IA",
+      "icono": "chat",
+      "descripcion": "Qué hace el asistente que atiende tu WhatsApp, cómo vende y cuándo te pasa una charla."
+    },
+    {
+      "id": "bandeja",
+      "nombre": "Bandeja de atención",
+      "icono": "bandeja",
+      "descripcion": "Cómo entrar, usar la app del celular y responder las charlas de tus clientes."
+    },
+    {
+      "id": "panel",
+      "nombre": "Panel del asistente",
+      "icono": "grafico",
+      "descripcion": "Lo que sabe el asistente de tu negocio, los números del mes y los seguimientos."
+    },
+    {
+      "id": "lily-reviews",
+      "nombre": "Reseñas con Lily",
+      "icono": "estrella",
+      "descripcion": "Cómo aprobar las reseñas que dejan tus clientes en la tienda."
+    }
   ]
 }
