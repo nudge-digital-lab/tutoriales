@@ -1,0 +1,9 @@
+{
+  "nombre": "Studio Complex",
+  "titulo": "Centro de Ayuda",
+  "dominio": "soporte.studiocomplex.com.ar",
+  "colecciones": [
+    { "id": "lily-reviews", "nombre": "Reseñas con Lily", "icono": "estrella",
+      "descripcion": "Cómo aprobar, responder y mostrar las reseñas que dejan tus clientes en la tienda." }
+  ]
+}
